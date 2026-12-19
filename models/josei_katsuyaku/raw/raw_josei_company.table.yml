@@ -9,4 +9,4 @@ annotations:
 fields:
   - name: corporate_number
     title: 法人番号
-    annotations: { queria: { semantic: { role: entity, name: corporate_number } } }
+    annotations: { queria: { semantic: { role: entity, name: legal_entity } } }
