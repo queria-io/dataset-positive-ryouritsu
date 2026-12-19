@@ -17,7 +17,7 @@ columns:
 - name: corporate_number
   title: 法人番号
   description: 法人番号（13 桁）。未公表は NULL、一部に重複あり
-  entity: corporate_number
+  entity: legal_entity
 - name: company_name
   title: 企業名
 - name: industry
