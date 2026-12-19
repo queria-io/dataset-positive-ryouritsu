@@ -18,7 +18,7 @@ bash scripts/sync-local.sh
 ```
 
 このスクリプトは fdl を最新に上げてから `scripts/build.sh` を流す。`scripts/build.sh` は
-`fdl checkout` で公開中のバージョンを取り出し、`main.py`（取得と dbt）を流し、`queria validate` を
+`fdl clone` で公開中のバージョンを取り出し、`main.py`（取得と dbt）を流し、`queria validate` を
 通してから `fdl commit` で新しいバージョンを公開する（`shared/scripts/build-fdl.sh`）。dbt を直接実行しない。
 
 パイプラインは `main.py` が担う:

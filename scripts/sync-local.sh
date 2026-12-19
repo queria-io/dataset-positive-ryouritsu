@@ -12,8 +12,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-# scripts/build.sh は submodule の shared/ を呼ぶ。clone 直後は空なので取得する
-git submodule update --init
+# scripts/build.sh は shared/ を呼ぶ。無ければ取得する
+[ -d shared ] || git clone --depth=1 https://github.com/queria-io/dataset-shared.git shared
 
 uv lock --upgrade-package fdl-cli
 uv sync
