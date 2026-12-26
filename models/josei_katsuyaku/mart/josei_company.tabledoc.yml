@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 女性活躍推進企業の指標
+title:
+  ja: 女性活躍推進企業の指標
+  en: Company indicators on women's participation in the workplace
 description: |-
   企業が女性の活躍推進企業データベースに公表した、女性管理職割合・男女の賃金の差異・育児休業取得率などの主要指標です。1 行が 1 企業です。
 

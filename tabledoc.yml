@@ -1,6 +1,8 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: positive_ryouritsu
-title: 女性の活躍推進企業データベース
+title:
+  ja: 女性の活躍推進企業データベース
+  en: Database on women's participation and advancement in the workplace
 description: |-
   企業が女性の活躍推進企業データベースに公表した、女性管理職割合・男女の賃金の差異・育児休業取得率などの女性活躍・両立支援の指標です。1 行が 1 企業で、法人番号で他のデータセットと結合できます。
 
@@ -44,7 +46,9 @@ spatial_coverage:
 update_frequency: irregular
 schemas:
 - name: josei_katsuyaku
-  title: 女性活躍推進企業
+  title:
+    ja: 女性活躍推進企業
+    en: Companies disclosing women's participation data
 annotations:
   queria:
     themes:
