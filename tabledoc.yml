@@ -6,19 +6,34 @@ description: |-
 
   出典：厚生労働省「女性の活躍推進企業データベース」を加工して作成。
 topics:
-- 女性活躍
-- 女性活躍推進法
-- 両立支援
-- 次世代育成支援対策推進法
-- えるぼし
-- くるみん
-- 男女の賃金の差異
-- 女性管理職
-- 育児休業
-- 人的資本
-- ESG
-- 法人番号
-- 厚生労働省
+  ja:
+    - 女性活躍
+    - 女性活躍推進法
+    - 両立支援
+    - 次世代育成支援対策推進法
+    - えるぼし
+    - くるみん
+    - 男女の賃金の差異
+    - 女性管理職
+    - 育児休業
+    - 人的資本
+    - ESG
+    - 法人番号
+    - 厚生労働省
+  en:
+    - women's participation
+    - Act on Promotion of Women's Participation
+    - work-life balance support
+    - Act on Support for Raising Next-Generation Children
+    - Eruboshi certification
+    - Kurumin certification
+    - gender pay gap
+    - women in management
+    - childcare leave
+    - human capital
+    - ESG
+    - corporate number
+    - Ministry of Health, Labour and Welfare
 synonyms:
 - 女性活躍推進
 - えるぼし
