@@ -60,7 +60,7 @@ LIMIT 20;
 女性の活躍推進企業データベースは日本国外からのアクセスを受け付けないため、日本国内の環境でビルドしたときにデータが新しくなります。
 
 ```bash
-git clone https://github.com/queria-io/dataset-shared.git shared  # 初回のみ。更新は git -C shared pull
-uv sync
-bash scripts/build.sh
+FDL_V2=/path/to/fdl bash scripts/sync-local.sh
 ```
+
+FDL_V2 には dataset-shared の scripts/fdl_versions.json が指定するバージョンの実行ファイルを渡します。更新手順は [MAINTAINING.md](MAINTAINING.md) にあります。

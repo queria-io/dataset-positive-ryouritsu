@@ -7,16 +7,12 @@
 # 公開には `queria login` 済みであること（fdl がそこからトークンを取る）。
 # ログインしていない環境では FDL_TOKEN に書き込めるトークンを渡す。
 #
-# uv.lock は fdl を最新に上げてから同期する。差分が出たらコミットする。
 set -euo pipefail
-
 cd "$(dirname "$0")/.."
 
-# scripts/build.sh は shared/ を呼ぶ。無ければ取得する
-[ -d shared ] || git clone --depth=1 https://github.com/queria-io/dataset-shared.git shared
-
-uv lock --upgrade-package fdl-cli
-uv sync
+if [ ! -f shared/scripts/build-fdl.sh ]; then
+  git clone --depth 1 --branch stable https://github.com/queria-io/dataset-shared.git shared
+fi
+: "${FDL_V2:?並行公開に使う FDL の絶対パスを指定してください}"
+uv sync --locked
 bash scripts/build.sh
-
-echo "published. uv.lock に差分があればコミットすること"

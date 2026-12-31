@@ -14,12 +14,10 @@
 書き込めるトークンを渡す）。
 
 ```bash
-bash scripts/sync-local.sh
+FDL_V2=/path/to/fdl bash scripts/sync-local.sh
 ```
 
-このスクリプトは fdl を最新に上げてから `scripts/build.sh` を流す。`scripts/build.sh` は
-`fdl clone` で公開中のバージョンを取り出し、`main.py`（取得と dbt）を流し、`queria validate` を
-通してから `fdl commit` で新しいバージョンを公開する（`shared/scripts/build-fdl.sh`）。dbt を直接実行しない。
+初回は dataset-shared の stable を shared/ に取得する。ビルド用の Python パッケージと並行公開用の FDL のバージョンは dataset-shared の scripts/fdl_versions.json に従う。FDL_V2 に並行公開用の実行ファイルの絶対パスを渡す。dbt を直接実行しない。
 
 パイプラインは `main.py` が担う:
 
