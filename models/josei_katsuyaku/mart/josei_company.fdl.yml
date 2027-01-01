@@ -1,18 +1,24 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: josei_katsuyaku.company
 title:
   ja: 女性活躍推進企業の指標
   en: Company indicators on women's participation in the workplace
 description:
-  ja: |-
-    企業が女性の活躍推進企業データベースに公表した、女性管理職割合・男女の賃金の差異・育児休業取得率などの主要指標です。1 行が 1 企業です。
+  ja: '企業が女性の活躍推進企業データベースに公表した、女性管理職割合・男女の賃金の差異・育児休業取得率などの主要指標です。1 行が 1 企業です。
+
 
     - 任意公表のため、公表していない指標は NULL です。0 ではありません
-    - 育児休業取得率は先頭の雇用管理区分の値だけです
-  en: |-
-    Key indicators that companies disclosed in the Database on women's participation and advancement in the workplace, such as the share of women in management, the gender wage gap, and the childcare leave rate. Each row is one company.
 
-    - Disclosure is voluntary, so indicators that a company has not disclosed are NULL, not 0
-    - The childcare leave rate covers only the first employment category
+    - 育児休業取得率は先頭の雇用管理区分の値だけです'
+  en: 'Key indicators that companies disclosed in the Database on women''s participation
+    and advancement in the workplace, such as the share of women in management, the
+    gender wage gap, and the childcare leave rate. Each row is one company.
+
+
+    - Disclosure is voluntary, so indicators that a company has not disclosed are
+    NULL, not 0
+
+    - The childcare leave rate covers only the first employment category'
 topics:
 - 女性活躍
 - 両立支援
@@ -29,7 +35,7 @@ columns:
   description:
     ja: 法人番号（13 桁）。未公表は NULL、一部に重複あり
     en: Corporate number (13 digits). NULL if not disclosed; some are duplicated
-  entity: legal_entity
+  entity: jp.legal_entity
 - name: company_name
   title:
     ja: 企業名
@@ -40,7 +46,8 @@ columns:
     en: Industry
   description:
     ja: 日本標準産業分類に準じた大分類相当の業種区分
-    en: Industry category, roughly equivalent to the divisions of the Japan Standard Industrial Classification
+    en: Industry category, roughly equivalent to the divisions of the Japan Standard
+      Industrial Classification
 - name: industry_detail
   title:
     ja: 業種（詳細分類）
@@ -58,14 +65,16 @@ columns:
     en: Company size
   description:
     ja: 常時雇用する労働者数の区分（例：10人未満 / 101～300人 / 5001人以上）
-    en: Category of the number of regularly employed workers (e.g. 10人未満 (fewer than 10) / 101～300人 (101 to 300) / 5001人以上 (5,001 or more))
+    en: Category of the number of regularly employed workers (e.g. 10人未満 (fewer than
+      10) / 101～300人 (101 to 300) / 5001人以上 (5,001 or more))
 - name: market_segment
   title:
     ja: 市場区分
     en: Market segment
   description:
     ja: 上場企業の市場区分（プライム / スタンダード / グロースなど）。非上場は NULL
-    en: Market segment of listed companies (プライム (Prime) / スタンダード (Standard) / グロース (Growth), etc.). NULL for unlisted companies
+    en: Market segment of listed companies (プライム (Prime) / スタンダード (Standard) / グロース
+      (Growth), etc.). NULL for unlisted companies
 - name: securities_code
   title:
     ja: 証券コード
@@ -79,14 +88,18 @@ columns:
     en: Eruboshi certification
   description:
     ja: 女性活躍推進法に基づくえるぼし認定の段階（認定段階１〜３ / 認定なし等）
-    en: Stage of Eruboshi certification under the Act on the Promotion of Women's Active Engagement in Professional Life (認定段階１〜３ (stages 1 to 3) / 認定なし (not certified), etc.)
+    en: Stage of Eruboshi certification under the Act on the Promotion of Women's
+      Active Engagement in Professional Life (認定段階１〜３ (stages 1 to 3) / 認定なし (not
+      certified), etc.)
 - name: kurumin
   title:
     ja: くるみん認定
     en: Kurumin certification
   description:
     ja: 次世代育成支援対策推進法に基づくくるみん認定の状況（認定あり / 認定なし等）
-    en: Status of Kurumin certification under the Act on Advancement of Measures to Support Raising Next-Generation Children (認定あり (certified) / 認定なし (not certified), etc.)
+    en: Status of Kurumin certification under the Act on Advancement of Measures to
+      Support Raising Next-Generation Children (認定あり (certified) / 認定なし (not certified),
+      etc.)
 - name: women_in_kakaricho_pct
   title:
     ja: 係長級に占める女性割合(%)
@@ -120,28 +133,32 @@ columns:
     en: Period covered by the gender wage gap
   description:
     ja: 男女の賃金の差異を算出した対象期間（例：2025年4月1日～2026年3月31日）
-    en: Period for which the gender wage gap was calculated (e.g. 2025年4月1日～2026年3月31日 (April 1, 2025 to March 31, 2026))
+    en: Period for which the gender wage gap was calculated (e.g. 2025年4月1日～2026年3月31日
+      (April 1, 2025 to March 31, 2026))
 - name: childcare_leave_category
   title:
     ja: 育児休業取得率の雇用管理区分
     en: Employment category for the childcare leave rate
   description:
     ja: 育児休業取得率を公表した先頭の雇用管理区分（例：正社員 / 全労働者）
-    en: First employment category for which the childcare leave rate was disclosed (e.g. 正社員 (regular employees) / 全労働者 (all workers))
+    en: First employment category for which the childcare leave rate was disclosed
+      (e.g. 正社員 (regular employees) / 全労働者 (all workers))
 - name: childcare_leave_male_pct
   title:
     ja: 育児休業取得率（男性, %）
     en: Childcare leave rate (men, %)
   description:
     ja: childcare_leave_category の区分における男性の育児休業取得率(%)
-    en: Childcare leave rate of men in the category given in childcare_leave_category (%)
+    en: Childcare leave rate of men in the category given in childcare_leave_category
+      (%)
 - name: childcare_leave_female_pct
   title:
     ja: 育児休業取得率（女性, %）
     en: Childcare leave rate (women, %)
   description:
     ja: childcare_leave_category の区分における女性の育児休業取得率(%)
-    en: Childcare leave rate of women in the category given in childcare_leave_category (%)
+    en: Childcare leave rate of women in the category given in childcare_leave_category
+      (%)
 - name: avg_monthly_overtime_hours
   title:
     ja: 一月当たりの平均残業時間(時間)

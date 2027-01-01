@@ -13,6 +13,6 @@ cd "$(dirname "$0")/.."
 if [ ! -f shared/scripts/build-fdl.sh ]; then
   git clone --depth 1 --branch stable https://github.com/queria-io/dataset-shared.git shared
 fi
-: "${FDL_V2:?並行公開に使う FDL の絶対パスを指定してください}"
+: "${FDL_V2:?0.55.0 以降の仮想環境の FDL の絶対パスを指定してください}"
 uv sync --locked
 bash scripts/build.sh

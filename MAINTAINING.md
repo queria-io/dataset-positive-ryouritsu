@@ -17,7 +17,7 @@
 FDL_V2=/path/to/fdl bash scripts/sync-local.sh
 ```
 
-初回は dataset-shared の stable を shared/ に取得する。ビルド用の Python パッケージと並行公開用の FDL のバージョンは dataset-shared の scripts/fdl_versions.json に従う。FDL_V2 に並行公開用の実行ファイルの絶対パスを渡す。dbt を直接実行しない。
+初回は dataset-shared の stable を shared/ に取得する。ビルド用の Python パッケージと公開用の FDL のバージョンは dataset-shared の scripts/fdl_versions.json に従う。FDL_V2 に公開用の実行ファイルの絶対パスを渡す。dbt を直接実行しない。
 
 パイプラインは `main.py` が担う:
 
